@@ -1,0 +1,3565 @@
+[
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "predict",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 20,
+                "class": null,
+                "arguments": []
+            }
+        ],
+        "imports": [
+            {
+                "module": "os",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py"
+            },
+            {
+                "module": "flask",
+                "names": [
+                    "Flask",
+                    "request",
+                    "jsonify"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py"
+            },
+            {
+                "module": "pandas",
+                "alias": "pd",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py"
+            },
+            {
+                "module": "joblib",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py"
+            },
+            {
+                "module": "flask_cors",
+                "names": [
+                    "CORS"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "Flask",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 7,
+                "called_from": null
+            },
+            {
+                "name": "CORS",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 8,
+                "called_from": null
+            },
+            {
+                "name": "load",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 11,
+                "called_from": null
+            },
+            {
+                "name": "load",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 12,
+                "called_from": null
+            },
+            {
+                "name": "load",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 13,
+                "called_from": null
+            },
+            {
+                "name": "read_csv",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 16,
+                "called_from": null
+            },
+            {
+                "name": "read_csv",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 17,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 22,
+                "called_from": "predict"
+            },
+            {
+                "name": "DataFrame",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 24,
+                "called_from": "predict"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 24,
+                "called_from": "predict"
+            },
+            {
+                "name": "predict",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 30,
+                "called_from": "predict"
+            },
+            {
+                "name": "inverse_transform",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 31,
+                "called_from": "predict"
+            },
+            {
+                "name": "jsonify",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 43,
+                "called_from": "predict"
+            },
+            {
+                "name": "route",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 19,
+                "called_from": "predict"
+            },
+            {
+                "name": "int",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 51,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 51,
+                "called_from": null
+            },
+            {
+                "name": "run",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\ML_Model\\app.py",
+                "line": 52,
+                "called_from": null
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+        "classes": [
+            {
+                "name": "ChatRequest",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 45,
+                "methods": []
+            },
+            {
+                "name": "SessionRequest",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 51,
+                "methods": []
+            }
+        ],
+        "functions": [
+            {
+                "name": "root",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 57,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "health",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 72,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "create_session_endpoint",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 83,
+                "class": null,
+                "arguments": [
+                    "req"
+                ]
+            },
+            {
+                "name": "get_session_info",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 89,
+                "class": null,
+                "arguments": [
+                    "session_id"
+                ]
+            },
+            {
+                "name": "get_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 97,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "limit"
+                ]
+            },
+            {
+                "name": "cleanup_sessions_endpoint",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 102,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "chat",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 108,
+                "class": null,
+                "arguments": [
+                    "req"
+                ]
+            },
+            {
+                "name": "clarify",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 167,
+                "class": null,
+                "arguments": [
+                    "req"
+                ]
+            }
+        ],
+        "imports": [
+            {
+                "module": "fastapi",
+                "names": [
+                    "FastAPI",
+                    "HTTPException",
+                    "Body"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "pydantic",
+                "names": [
+                    "BaseModel"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "json",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "typing",
+                "names": [
+                    "Optional"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.clarify",
+                "names": [
+                    "build_clarification"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.confidence",
+                "names": [
+                    "assess_confidence"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.nlp",
+                "names": [
+                    "analyze_text"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.response",
+                "names": [
+                    "build_response"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.session",
+                "names": [
+                    "get_session",
+                    "update_session",
+                    "create_new_session",
+                    "add_chat_message",
+                    "get_chat_history",
+                    "is_session_expired",
+                    "cleanup_expired_sessions"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.context",
+                "names": [
+                    "merge_context"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.followup",
+                "names": [
+                    "generate_followup",
+                    "get_session_summary",
+                    "check_previous_context"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.llm",
+                "names": [
+                    "enhance_response",
+                    "is_llm_available",
+                    "get_available_models"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "utils.database",
+                "names": [
+                    "init_db"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            },
+            {
+                "module": "fastapi.middleware.cors",
+                "names": [
+                    "CORSMiddleware"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "FastAPI",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 28,
+                "called_from": null
+            },
+            {
+                "name": "add_middleware",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 29,
+                "called_from": null
+            },
+            {
+                "name": "init_db",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 36,
+                "called_from": null
+            },
+            {
+                "name": "open",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 38,
+                "called_from": null
+            },
+            {
+                "name": "load",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 39,
+                "called_from": null
+            },
+            {
+                "name": "open",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 41,
+                "called_from": null
+            },
+            {
+                "name": "load",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 42,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 56,
+                "called_from": "root"
+            },
+            {
+                "name": "is_llm_available",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 75,
+                "called_from": "health"
+            },
+            {
+                "name": "get_available_models",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 76,
+                "called_from": "health"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 77,
+                "called_from": "health"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 78,
+                "called_from": "health"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 71,
+                "called_from": "health"
+            },
+            {
+                "name": "create_new_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 84,
+                "called_from": "create_session_endpoint"
+            },
+            {
+                "name": "post",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 82,
+                "called_from": "create_session_endpoint"
+            },
+            {
+                "name": "get_session_state",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 90,
+                "called_from": "get_session_info"
+            },
+            {
+                "name": "HTTPException",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 92,
+                "called_from": "get_session_info"
+            },
+            {
+                "name": "get_session_summary",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 93,
+                "called_from": "get_session_info"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 88,
+                "called_from": "get_session_info"
+            },
+            {
+                "name": "get_chat_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 98,
+                "called_from": "get_history"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 96,
+                "called_from": "get_history"
+            },
+            {
+                "name": "cleanup_expired_sessions",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 103,
+                "called_from": "cleanup_sessions_endpoint"
+            },
+            {
+                "name": "post",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 101,
+                "called_from": "cleanup_sessions_endpoint"
+            },
+            {
+                "name": "get_session_state",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 113,
+                "called_from": "chat"
+            },
+            {
+                "name": "create_new_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 116,
+                "called_from": "chat"
+            },
+            {
+                "name": "get_session_state",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 117,
+                "called_from": "chat"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 119,
+                "called_from": "chat"
+            },
+            {
+                "name": "analyze_text",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 121,
+                "called_from": "chat"
+            },
+            {
+                "name": "merge_context",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 122,
+                "called_from": "chat"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 123,
+                "called_from": "chat"
+            },
+            {
+                "name": "get_chat_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 125,
+                "called_from": "chat"
+            },
+            {
+                "name": "add_chat_message",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 127,
+                "called_from": "chat"
+            },
+            {
+                "name": "assess_confidence",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 129,
+                "called_from": "chat"
+            },
+            {
+                "name": "build_clarification",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 132,
+                "called_from": "chat"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 133,
+                "called_from": "chat"
+            },
+            {
+                "name": "is_llm_available",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 136,
+                "called_from": "chat"
+            },
+            {
+                "name": "enhance_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 137,
+                "called_from": "chat"
+            },
+            {
+                "name": "build_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 144,
+                "called_from": "chat"
+            },
+            {
+                "name": "is_llm_available",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 146,
+                "called_from": "chat"
+            },
+            {
+                "name": "enhance_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 147,
+                "called_from": "chat"
+            },
+            {
+                "name": "add_chat_message",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 154,
+                "called_from": "chat"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 154,
+                "called_from": "chat"
+            },
+            {
+                "name": "update_session_state",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 156,
+                "called_from": "chat"
+            },
+            {
+                "name": "generate_followup",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 159,
+                "called_from": "chat"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 159,
+                "called_from": "chat"
+            },
+            {
+                "name": "post",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 107,
+                "called_from": "chat"
+            },
+            {
+                "name": "get_session_state",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 168,
+                "called_from": "clarify"
+            },
+            {
+                "name": "HTTPException",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 170,
+                "called_from": "clarify"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 172,
+                "called_from": "clarify"
+            },
+            {
+                "name": "analyze_text",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 173,
+                "called_from": "clarify"
+            },
+            {
+                "name": "merge_context",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 174,
+                "called_from": "clarify"
+            },
+            {
+                "name": "build_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 176,
+                "called_from": "clarify"
+            },
+            {
+                "name": "add_chat_message",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 178,
+                "called_from": "clarify"
+            },
+            {
+                "name": "add_chat_message",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 179,
+                "called_from": "clarify"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 179,
+                "called_from": "clarify"
+            },
+            {
+                "name": "update_session_state",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 181,
+                "called_from": "clarify"
+            },
+            {
+                "name": "is_llm_available",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 183,
+                "called_from": "clarify"
+            },
+            {
+                "name": "enhance_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 184,
+                "called_from": "clarify"
+            },
+            {
+                "name": "get_chat_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 188,
+                "called_from": "clarify"
+            },
+            {
+                "name": "post",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+                "line": 166,
+                "called_from": "clarify"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "mock_db",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 12,
+                "class": null,
+                "arguments": [
+                    "monkeypatch"
+                ]
+            },
+            {
+                "name": "get_session_none",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 15,
+                "class": null,
+                "arguments": [
+                    "session_id"
+                ]
+            },
+            {
+                "name": "create_session_noop",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 18,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "user_id"
+                ]
+            },
+            {
+                "name": "update_session_noop",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 21,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "context",
+                    "user_id"
+                ]
+            },
+            {
+                "name": "add_message_noop",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 24,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "role",
+                    "content"
+                ]
+            },
+            {
+                "name": "get_history_empty",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 27,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "limit"
+                ]
+            },
+            {
+                "name": "cleanup_zero",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 30,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "mock_llm",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 42,
+                "class": null,
+                "arguments": [
+                    "monkeypatch"
+                ]
+            },
+            {
+                "name": "llm_off",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 45,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "mock_nlp",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 52,
+                "class": null,
+                "arguments": [
+                    "monkeypatch"
+                ]
+            },
+            {
+                "name": "analyze_headache",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 55,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "test_root",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 70,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "test_health",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 76,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "test_create_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 82,
+                "class": null,
+                "arguments": [
+                    "mock_db"
+                ]
+            },
+            {
+                "name": "test_get_session_not_found",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 88,
+                "class": null,
+                "arguments": [
+                    "mock_db"
+                ]
+            },
+            {
+                "name": "test_chat_symptom_report",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 93,
+                "class": null,
+                "arguments": [
+                    "mock_db",
+                    "mock_nlp",
+                    "mock_llm"
+                ]
+            }
+        ],
+        "imports": [
+            {
+                "module": "sys",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py"
+            },
+            {
+                "module": "os",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py"
+            },
+            {
+                "module": "pytest",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py"
+            },
+            {
+                "module": "fastapi.testclient",
+                "names": [
+                    "TestClient"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py"
+            },
+            {
+                "module": "app",
+                "names": [
+                    "app"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py"
+            },
+            {
+                "module": "app",
+                "alias": "m",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py"
+            },
+            {
+                "module": "app",
+                "alias": "m",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py"
+            },
+            {
+                "module": "app",
+                "alias": "m",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "insert",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 6,
+                "called_from": null
+            },
+            {
+                "name": "dirname",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 6,
+                "called_from": null
+            },
+            {
+                "name": "TestClient",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 9,
+                "called_from": null
+            },
+            {
+                "name": "setattr",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 33,
+                "called_from": "mock_db"
+            },
+            {
+                "name": "setattr",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 34,
+                "called_from": "mock_db"
+            },
+            {
+                "name": "setattr",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 35,
+                "called_from": "mock_db"
+            },
+            {
+                "name": "setattr",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 36,
+                "called_from": "mock_db"
+            },
+            {
+                "name": "setattr",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 37,
+                "called_from": "mock_db"
+            },
+            {
+                "name": "setattr",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 38,
+                "called_from": "mock_db"
+            },
+            {
+                "name": "setattr",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 48,
+                "called_from": "mock_llm"
+            },
+            {
+                "name": "setattr",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 67,
+                "called_from": "mock_nlp"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 71,
+                "called_from": "test_root"
+            },
+            {
+                "name": "json",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 73,
+                "called_from": "test_root"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 77,
+                "called_from": "test_health"
+            },
+            {
+                "name": "json",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 79,
+                "called_from": "test_health"
+            },
+            {
+                "name": "post",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 83,
+                "called_from": "test_create_session"
+            },
+            {
+                "name": "json",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 85,
+                "called_from": "test_create_session"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 89,
+                "called_from": "test_get_session_not_found"
+            },
+            {
+                "name": "post",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 94,
+                "called_from": "test_chat_symptom_report"
+            },
+            {
+                "name": "json",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+                "line": 98,
+                "called_from": "test_chat_symptom_report"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "build_clarification",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 3,
+                "class": null,
+                "arguments": [
+                    "nlp_data",
+                    "state"
+                ]
+            }
+        ],
+        "imports": [
+            {
+                "module": "random",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 4,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 5,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 6,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 7,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "insert",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 21,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 25,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 28,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 42,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 45,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 59,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 74,
+                "called_from": "build_clarification"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\clarify.py",
+                "line": 87,
+                "called_from": "build_clarification"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "assess_confidence",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+                "line": 1,
+                "class": null,
+                "arguments": [
+                    "nlp_data",
+                    "rules"
+                ]
+            }
+        ],
+        "imports": [],
+        "function_calls": [
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+                "line": 2,
+                "called_from": "assess_confidence"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+                "line": 3,
+                "called_from": "assess_confidence"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+                "line": 4,
+                "called_from": "assess_confidence"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+                "line": 5,
+                "called_from": "assess_confidence"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+                "line": 6,
+                "called_from": "assess_confidence"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+                "line": 25,
+                "called_from": "assess_confidence"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\confidence.py",
+                "line": 33,
+                "called_from": "assess_confidence"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "merge_context",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 1,
+                "class": null,
+                "arguments": [
+                    "old",
+                    "new"
+                ]
+            }
+        ],
+        "imports": [],
+        "function_calls": [
+            {
+                "name": "copy",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 2,
+                "called_from": "merge_context"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 4,
+                "called_from": "merge_context"
+            },
+            {
+                "name": "list",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 5,
+                "called_from": "merge_context"
+            },
+            {
+                "name": "set",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 5,
+                "called_from": "merge_context"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 5,
+                "called_from": "merge_context"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 7,
+                "called_from": "merge_context"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 10,
+                "called_from": "merge_context"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\context.py",
+                "line": 13,
+                "called_from": "merge_context"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 7,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "init_db",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 12,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "create_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 50,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "user_id"
+                ]
+            },
+            {
+                "name": "get_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 62,
+                "class": null,
+                "arguments": [
+                    "session_id"
+                ]
+            },
+            {
+                "name": "update_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 74,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "context",
+                    "user_id"
+                ]
+            },
+            {
+                "name": "add_message",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 90,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "role",
+                    "content"
+                ]
+            },
+            {
+                "name": "get_conversation_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 101,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "limit"
+                ]
+            },
+            {
+                "name": "cleanup_sessions",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 114,
+                "class": null,
+                "arguments": [
+                    "max_age_seconds"
+                ]
+            },
+            {
+                "name": "get_recent_sessions",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 132,
+                "class": null,
+                "arguments": [
+                    "limit"
+                ]
+            }
+        ],
+        "imports": [
+            {
+                "module": "sqlite3",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py"
+            },
+            {
+                "module": "time",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py"
+            },
+            {
+                "module": "pathlib",
+                "names": [
+                    "Path"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py"
+            },
+            {
+                "module": "json",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "Path",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 5,
+                "called_from": null
+            },
+            {
+                "name": "connect",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 8,
+                "called_from": "get_connection"
+            },
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 13,
+                "called_from": "init_db"
+            },
+            {
+                "name": "cursor",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 14,
+                "called_from": "init_db"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 16,
+                "called_from": "init_db"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 26,
+                "called_from": "init_db"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 37,
+                "called_from": "init_db"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 42,
+                "called_from": "init_db"
+            },
+            {
+                "name": "commit",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 47,
+                "called_from": "init_db"
+            },
+            {
+                "name": "close",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 48,
+                "called_from": "init_db"
+            },
+            {
+                "name": "time",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 51,
+                "called_from": "create_session"
+            },
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 52,
+                "called_from": "create_session"
+            },
+            {
+                "name": "cursor",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 53,
+                "called_from": "create_session"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 54,
+                "called_from": "create_session"
+            },
+            {
+                "name": "commit",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 59,
+                "called_from": "create_session"
+            },
+            {
+                "name": "close",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 60,
+                "called_from": "create_session"
+            },
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 63,
+                "called_from": "get_session"
+            },
+            {
+                "name": "cursor",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 64,
+                "called_from": "get_session"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 65,
+                "called_from": "get_session"
+            },
+            {
+                "name": "fetchone",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 68,
+                "called_from": "get_session"
+            },
+            {
+                "name": "close",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 69,
+                "called_from": "get_session"
+            },
+            {
+                "name": "dict",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 71,
+                "called_from": "get_session"
+            },
+            {
+                "name": "time",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 75,
+                "called_from": "update_session"
+            },
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 76,
+                "called_from": "update_session"
+            },
+            {
+                "name": "cursor",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 77,
+                "called_from": "update_session"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 79,
+                "called_from": "update_session"
+            },
+            {
+                "name": "dumps",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 86,
+                "called_from": "update_session"
+            },
+            {
+                "name": "dumps",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 86,
+                "called_from": "update_session"
+            },
+            {
+                "name": "commit",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 87,
+                "called_from": "update_session"
+            },
+            {
+                "name": "close",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 88,
+                "called_from": "update_session"
+            },
+            {
+                "name": "time",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 91,
+                "called_from": "add_message"
+            },
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 92,
+                "called_from": "add_message"
+            },
+            {
+                "name": "cursor",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 93,
+                "called_from": "add_message"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 94,
+                "called_from": "add_message"
+            },
+            {
+                "name": "commit",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 98,
+                "called_from": "add_message"
+            },
+            {
+                "name": "close",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 99,
+                "called_from": "add_message"
+            },
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 102,
+                "called_from": "get_conversation_history"
+            },
+            {
+                "name": "cursor",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 103,
+                "called_from": "get_conversation_history"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 104,
+                "called_from": "get_conversation_history"
+            },
+            {
+                "name": "fetchall",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 110,
+                "called_from": "get_conversation_history"
+            },
+            {
+                "name": "close",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 111,
+                "called_from": "get_conversation_history"
+            },
+            {
+                "name": "time",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 115,
+                "called_from": "cleanup_sessions"
+            },
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 117,
+                "called_from": "cleanup_sessions"
+            },
+            {
+                "name": "cursor",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 118,
+                "called_from": "cleanup_sessions"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 119,
+                "called_from": "cleanup_sessions"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 124,
+                "called_from": "cleanup_sessions"
+            },
+            {
+                "name": "commit",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 128,
+                "called_from": "cleanup_sessions"
+            },
+            {
+                "name": "close",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 129,
+                "called_from": "cleanup_sessions"
+            },
+            {
+                "name": "get_connection",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 133,
+                "called_from": "get_recent_sessions"
+            },
+            {
+                "name": "cursor",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 134,
+                "called_from": "get_recent_sessions"
+            },
+            {
+                "name": "execute",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 135,
+                "called_from": "get_recent_sessions"
+            },
+            {
+                "name": "fetchall",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 139,
+                "called_from": "get_recent_sessions"
+            },
+            {
+                "name": "close",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 140,
+                "called_from": "get_recent_sessions"
+            },
+            {
+                "name": "dict",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 141,
+                "called_from": "get_recent_sessions"
+            },
+            {
+                "name": "init_db",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\database.py",
+                "line": 143,
+                "called_from": null
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "get_last_intent",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 40,
+                "class": null,
+                "arguments": [
+                    "session_id"
+                ]
+            },
+            {
+                "name": "generate_followup",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 49,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "current_intent"
+                ]
+            },
+            {
+                "name": "get_session_summary",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 82,
+                "class": null,
+                "arguments": [
+                    "session_id"
+                ]
+            },
+            {
+                "name": "check_previous_context",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 110,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "current_input"
+                ]
+            }
+        ],
+        "imports": [
+            {
+                "module": "utils.database",
+                "names": [
+                    "get_conversation_history",
+                    "get_session"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py"
+            },
+            {
+                "module": "json",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py"
+            },
+            {
+                "module": "random",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "get_conversation_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 41,
+                "called_from": "get_last_intent"
+            },
+            {
+                "name": "reversed",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 42,
+                "called_from": "get_last_intent"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 44,
+                "called_from": "get_last_intent"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 44,
+                "called_from": "get_last_intent"
+            },
+            {
+                "name": "db_get_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 50,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 54,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "loads",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 56,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 60,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 61,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 62,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "get_last_intent",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 69,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 72,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 75,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 78,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "choice",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 80,
+                "called_from": "generate_followup"
+            },
+            {
+                "name": "get_conversation_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 83,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "db_get_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 84,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 92,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 94,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 96,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 96,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 97,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 98,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 98,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 99,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 103,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 107,
+                "called_from": "get_session_summary"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 111,
+                "called_from": "check_previous_context"
+            },
+            {
+                "name": "get_conversation_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 112,
+                "called_from": "check_previous_context"
+            },
+            {
+                "name": "any",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 116,
+                "called_from": "check_previous_context"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\followup.py",
+                "line": 119,
+                "called_from": "check_previous_context"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\intent.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "detect_intent",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\intent.py",
+                "line": 5,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            }
+        ],
+        "imports": [
+            {
+                "module": "utils.rules_loader",
+                "names": [
+                    "load_emergencies"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\intent.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "load_emergencies",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\intent.py",
+                "line": 3,
+                "called_from": null
+            },
+            {
+                "name": "any",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\intent.py",
+                "line": 10,
+                "called_from": "detect_intent"
+            },
+            {
+                "name": "endswith",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\intent.py",
+                "line": 13,
+                "called_from": "detect_intent"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "is_llm_available",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 40,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "get_available_models",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 53,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "build_messages",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 69,
+                "class": null,
+                "arguments": [
+                    "conversation_history",
+                    "context",
+                    "rule_response",
+                    "user_input"
+                ]
+            },
+            {
+                "name": "generate_response_ollama",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 115,
+                "class": null,
+                "arguments": [
+                    "prompt",
+                    "messages"
+                ]
+            },
+            {
+                "name": "generate_response_openai",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 128,
+                "class": null,
+                "arguments": [
+                    "prompt",
+                    "messages"
+                ]
+            },
+            {
+                "name": "generate_response_google",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 143,
+                "class": null,
+                "arguments": [
+                    "prompt",
+                    "messages"
+                ]
+            },
+            {
+                "name": "generate_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 161,
+                "class": null,
+                "arguments": [
+                    "prompt",
+                    "context",
+                    "conversation_history",
+                    "rule_response"
+                ]
+            },
+            {
+                "name": "enhance_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 181,
+                "class": null,
+                "arguments": [
+                    "rule_response",
+                    "user_input",
+                    "context",
+                    "conversation_history"
+                ]
+            }
+        ],
+        "imports": [
+            {
+                "module": "os",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py"
+            },
+            {
+                "module": "json",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py"
+            },
+            {
+                "module": "requests",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py"
+            },
+            {
+                "module": "typing",
+                "names": [
+                    "Optional"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py"
+            },
+            {
+                "module": "pathlib",
+                "names": [
+                    "Path"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py"
+            },
+            {
+                "module": "dotenv",
+                "names": [
+                    "load_dotenv"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py"
+            },
+            {
+                "module": "openai",
+                "names": [
+                    "OpenAI"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py"
+            },
+            {
+                "module": "google.generativeai",
+                "alias": "genai",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "Path",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 7,
+                "called_from": null
+            },
+            {
+                "name": "exists",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 8,
+                "called_from": null
+            },
+            {
+                "name": "load_dotenv",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 10,
+                "called_from": null
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 12,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 12,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 14,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 15,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 17,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 18,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 20,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 21,
+                "called_from": null
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 43,
+                "called_from": "is_llm_available"
+            },
+            {
+                "name": "bool",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 48,
+                "called_from": "is_llm_available"
+            },
+            {
+                "name": "bool",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 50,
+                "called_from": "is_llm_available"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 56,
+                "called_from": "get_available_models"
+            },
+            {
+                "name": "json",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 58,
+                "called_from": "get_available_models"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 59,
+                "called_from": "get_available_models"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 79,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 82,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 83,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 84,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 90,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 91,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 92,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 93,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 97,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "join",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 97,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 99,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 101,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 103,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 106,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "join",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 108,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 111,
+                "called_from": "build_messages"
+            },
+            {
+                "name": "post",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 117,
+                "called_from": "generate_response_ollama"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 123,
+                "called_from": "generate_response_ollama"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 123,
+                "called_from": "generate_response_ollama"
+            },
+            {
+                "name": "json",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 123,
+                "called_from": "generate_response_ollama"
+            },
+            {
+                "name": "print",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 125,
+                "called_from": "generate_response_ollama"
+            },
+            {
+                "name": "OpenAI",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 131,
+                "called_from": "generate_response_openai"
+            },
+            {
+                "name": "create",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 132,
+                "called_from": "generate_response_openai"
+            },
+            {
+                "name": "print",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 140,
+                "called_from": "generate_response_openai"
+            },
+            {
+                "name": "configure",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 146,
+                "called_from": "generate_response_google"
+            },
+            {
+                "name": "GenerativeModel",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 154,
+                "called_from": "generate_response_google"
+            },
+            {
+                "name": "generate_content",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 155,
+                "called_from": "generate_response_google"
+            },
+            {
+                "name": "print",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 158,
+                "called_from": "generate_response_google"
+            },
+            {
+                "name": "is_llm_available",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 167,
+                "called_from": "generate_response"
+            },
+            {
+                "name": "build_messages",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 170,
+                "called_from": "generate_response"
+            },
+            {
+                "name": "generate_response_ollama",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 173,
+                "called_from": "generate_response"
+            },
+            {
+                "name": "generate_response_openai",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 175,
+                "called_from": "generate_response"
+            },
+            {
+                "name": "generate_response_google",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 177,
+                "called_from": "generate_response"
+            },
+            {
+                "name": "generate_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\llm.py",
+                "line": 187,
+                "called_from": "enhance_response"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "normalize",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 33,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "tokenize",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 39,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "extract_symptoms",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 43,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "_is_negated",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 91,
+                "class": null,
+                "arguments": [
+                    "term",
+                    "text"
+                ]
+            },
+            {
+                "name": "extract_duration",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 101,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "extract_severity",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 143,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "extract_urgency",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 157,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "detect_intent",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 166,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "extract_medical_entities",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 189,
+                "class": null,
+                "arguments": [
+                    "text"
+                ]
+            },
+            {
+                "name": "analyze_text",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 210,
+                "class": null,
+                "arguments": [
+                    "raw_text"
+                ]
+            }
+        ],
+        "imports": [
+            {
+                "module": "re",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py"
+            },
+            {
+                "module": "utils.rules_loader",
+                "names": [
+                    "load_symptoms",
+                    "load_emergencies"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py"
+            },
+            {
+                "module": "spacy",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "load",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 6,
+                "called_from": null
+            },
+            {
+                "name": "load_symptoms",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 12,
+                "called_from": null
+            },
+            {
+                "name": "load_emergencies",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 13,
+                "called_from": null
+            },
+            {
+                "name": "strip",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 34,
+                "called_from": "normalize"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 34,
+                "called_from": "normalize"
+            },
+            {
+                "name": "sub",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 35,
+                "called_from": "normalize"
+            },
+            {
+                "name": "sub",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 36,
+                "called_from": "normalize"
+            },
+            {
+                "name": "strip",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 37,
+                "called_from": "normalize"
+            },
+            {
+                "name": "normalize",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 40,
+                "called_from": "tokenize"
+            },
+            {
+                "name": "split",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 41,
+                "called_from": "tokenize"
+            },
+            {
+                "name": "set",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 44,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 45,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "tokenize",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 46,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "set",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 47,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "split",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 47,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "items",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 49,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "split",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 50,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "all",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 52,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "_is_negated",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 53,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "add",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 54,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "find",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 56,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "max",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 57,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 58,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 58,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "isalnum",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 59,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "isalnum",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 59,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "_is_negated",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 60,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "add",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 61,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 63,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "split",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 64,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "all",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 65,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "_is_negated",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 66,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "add",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 67,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "all",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 68,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "any",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 68,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "_is_negated",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 69,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "add",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 70,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "find",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 72,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "max",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 73,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 74,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "len",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 74,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "isalnum",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 75,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "isalnum",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 75,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "_is_negated",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 76,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "add",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 77,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 79,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "add",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 81,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "split",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 84,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "all",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 85,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "_is_negated",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 86,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "add",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 87,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "split",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 87,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "list",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 89,
+                "called_from": "extract_symptoms"
+            },
+            {
+                "name": "split",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 92,
+                "called_from": "_is_negated"
+            },
+            {
+                "name": "enumerate",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 93,
+                "called_from": "_is_negated"
+            },
+            {
+                "name": "max",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 95,
+                "called_from": "_is_negated"
+            },
+            {
+                "name": "any",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 97,
+                "called_from": "_is_negated"
+            },
+            {
+                "name": "join",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 97,
+                "called_from": "_is_negated"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 102,
+                "called_from": "extract_duration"
+            },
+            {
+                "name": "search",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 115,
+                "called_from": "extract_duration"
+            },
+            {
+                "name": "int",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 117,
+                "called_from": "extract_duration"
+            },
+            {
+                "name": "group",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 117,
+                "called_from": "extract_duration"
+            },
+            {
+                "name": "group",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 118,
+                "called_from": "extract_duration"
+            },
+            {
+                "name": "group",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 120,
+                "called_from": "extract_duration"
+            },
+            {
+                "name": "group",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 122,
+                "called_from": "extract_duration"
+            },
+            {
+                "name": "group",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 124,
+                "called_from": "extract_duration"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 144,
+                "called_from": "extract_severity"
+            },
+            {
+                "name": "items",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 146,
+                "called_from": "extract_severity"
+            },
+            {
+                "name": "any",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 147,
+                "called_from": "extract_severity"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 158,
+                "called_from": "extract_urgency"
+            },
+            {
+                "name": "any",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 160,
+                "called_from": "extract_urgency"
+            },
+            {
+                "name": "any",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 162,
+                "called_from": "extract_urgency"
+            },
+            {
+                "name": "normalize",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 167,
+                "called_from": "detect_intent"
+            },
+            {
+                "name": "items",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 170,
+                "called_from": "detect_intent"
+            },
+            {
+                "name": "max",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 181,
+                "called_from": "detect_intent"
+            },
+            {
+                "name": "values",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 181,
+                "called_from": "detect_intent"
+            },
+            {
+                "name": "items",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 183,
+                "called_from": "detect_intent"
+            },
+            {
+                "name": "lower",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 196,
+                "called_from": "extract_medical_entities"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 201,
+                "called_from": "extract_medical_entities"
+            },
+            {
+                "name": "list",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 203,
+                "called_from": "extract_medical_entities"
+            },
+            {
+                "name": "keys",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 203,
+                "called_from": "extract_medical_entities"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 206,
+                "called_from": "extract_medical_entities"
+            },
+            {
+                "name": "normalize",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 211,
+                "called_from": "analyze_text"
+            },
+            {
+                "name": "tokenize",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 212,
+                "called_from": "analyze_text"
+            },
+            {
+                "name": "detect_intent",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 215,
+                "called_from": "analyze_text"
+            },
+            {
+                "name": "extract_symptoms",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 216,
+                "called_from": "analyze_text"
+            },
+            {
+                "name": "extract_duration",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 217,
+                "called_from": "analyze_text"
+            },
+            {
+                "name": "extract_severity",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 218,
+                "called_from": "analyze_text"
+            },
+            {
+                "name": "extract_urgency",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 219,
+                "called_from": "analyze_text"
+            },
+            {
+                "name": "extract_medical_entities",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\nlp.py",
+                "line": 220,
+                "called_from": "analyze_text"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "build_response",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 1,
+                "class": null,
+                "arguments": [
+                    "nlp_data",
+                    "rules",
+                    "emergencies"
+                ]
+            }
+        ],
+        "imports": [],
+        "function_calls": [
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 2,
+                "called_from": "build_response"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 9,
+                "called_from": "build_response"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 10,
+                "called_from": "build_response"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 11,
+                "called_from": "build_response"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 12,
+                "called_from": "build_response"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 28,
+                "called_from": "build_response"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 30,
+                "called_from": "build_response"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 31,
+                "called_from": "build_response"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 33,
+                "called_from": "build_response"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 33,
+                "called_from": "build_response"
+            },
+            {
+                "name": "upper",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 35,
+                "called_from": "build_response"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 37,
+                "called_from": "build_response"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 41,
+                "called_from": "build_response"
+            },
+            {
+                "name": "join",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 46,
+                "called_from": "build_response"
+            },
+            {
+                "name": "append",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 58,
+                "called_from": "build_response"
+            },
+            {
+                "name": "join",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 60,
+                "called_from": "build_response"
+            },
+            {
+                "name": "join",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\response.py",
+                "line": 63,
+                "called_from": "build_response"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "load_symptoms",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+                "line": 7,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "load_emergencies",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+                "line": 11,
+                "class": null,
+                "arguments": []
+            }
+        ],
+        "imports": [
+            {
+                "module": "json",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py"
+            },
+            {
+                "module": "pathlib",
+                "names": [
+                    "Path"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "resolve",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+                "line": 4,
+                "called_from": null
+            },
+            {
+                "name": "Path",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+                "line": 4,
+                "called_from": null
+            },
+            {
+                "name": "open",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+                "line": 8,
+                "called_from": "load_symptoms"
+            },
+            {
+                "name": "load",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+                "line": 9,
+                "called_from": "load_symptoms"
+            },
+            {
+                "name": "open",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+                "line": 12,
+                "called_from": "load_emergencies"
+            },
+            {
+                "name": "load",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\rules_loader.py",
+                "line": 13,
+                "called_from": "load_emergencies"
+            }
+        ]
+    },
+    {
+        "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+        "classes": [],
+        "functions": [
+            {
+                "name": "get_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 17,
+                "class": null,
+                "arguments": [
+                    "session_id"
+                ]
+            },
+            {
+                "name": "create_new_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 31,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "user_id"
+                ]
+            },
+            {
+                "name": "update_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 35,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "context",
+                    "user_id"
+                ]
+            },
+            {
+                "name": "add_chat_message",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 40,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "role",
+                    "content"
+                ]
+            },
+            {
+                "name": "get_chat_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 43,
+                "class": null,
+                "arguments": [
+                    "session_id",
+                    "limit"
+                ]
+            },
+            {
+                "name": "is_session_expired",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 47,
+                "class": null,
+                "arguments": [
+                    "session_id"
+                ]
+            },
+            {
+                "name": "cleanup_expired_sessions",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 54,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "start_cleanup_scheduler",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 61,
+                "class": null,
+                "arguments": []
+            },
+            {
+                "name": "run",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 62,
+                "class": null,
+                "arguments": []
+            }
+        ],
+        "imports": [
+            {
+                "module": "utils.database",
+                "names": [
+                    "create_session",
+                    "get_session",
+                    "update_session",
+                    "add_message",
+                    "get_conversation_history",
+                    "cleanup_sessions",
+                    "get_recent_sessions"
+                ],
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py"
+            },
+            {
+                "module": "time",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py"
+            },
+            {
+                "module": "threading",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py"
+            },
+            {
+                "module": "json",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py"
+            },
+            {
+                "module": "json",
+                "alias": null,
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py"
+            }
+        ],
+        "function_calls": [
+            {
+                "name": "db_get_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 18,
+                "called_from": "get_session"
+            },
+            {
+                "name": "time",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 20,
+                "called_from": "get_session"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 21,
+                "called_from": "get_session"
+            },
+            {
+                "name": "loads",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 24,
+                "called_from": "get_session"
+            },
+            {
+                "name": "create_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 32,
+                "called_from": "create_new_session"
+            },
+            {
+                "name": "time",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 33,
+                "called_from": "create_new_session"
+            },
+            {
+                "name": "db_update_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 37,
+                "called_from": "update_session"
+            },
+            {
+                "name": "time",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 38,
+                "called_from": "update_session"
+            },
+            {
+                "name": "add_message",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 41,
+                "called_from": "add_chat_message"
+            },
+            {
+                "name": "get_conversation_history",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 44,
+                "called_from": "get_chat_history"
+            },
+            {
+                "name": "list",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 45,
+                "called_from": "get_chat_history"
+            },
+            {
+                "name": "reversed",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 45,
+                "called_from": "get_chat_history"
+            },
+            {
+                "name": "db_get_session",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 48,
+                "called_from": "is_session_expired"
+            },
+            {
+                "name": "time",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 51,
+                "called_from": "is_session_expired"
+            },
+            {
+                "name": "get",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 51,
+                "called_from": "is_session_expired"
+            },
+            {
+                "name": "cleanup_sessions",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 55,
+                "called_from": "cleanup_expired_sessions"
+            },
+            {
+                "name": "list",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 56,
+                "called_from": "cleanup_expired_sessions"
+            },
+            {
+                "name": "keys",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 56,
+                "called_from": "cleanup_expired_sessions"
+            },
+            {
+                "name": "is_session_expired",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 57,
+                "called_from": "cleanup_expired_sessions"
+            },
+            {
+                "name": "pop",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 58,
+                "called_from": "cleanup_expired_sessions"
+            },
+            {
+                "name": "sleep",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 64,
+                "called_from": "run"
+            },
+            {
+                "name": "cleanup_expired_sessions",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 65,
+                "called_from": "run"
+            },
+            {
+                "name": "Thread",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 66,
+                "called_from": "start_cleanup_scheduler"
+            },
+            {
+                "name": "start",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 67,
+                "called_from": "start_cleanup_scheduler"
+            },
+            {
+                "name": "start_cleanup_scheduler",
+                "file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\utils\\session.py",
+                "line": 69,
+                "called_from": null
+            }
+        ]
+    }
+]

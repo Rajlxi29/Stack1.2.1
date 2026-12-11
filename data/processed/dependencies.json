@@ -1,0 +1,53 @@
+{
+    "dependencies": [
+        {
+            "source_file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+            "target_file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+            "imported_module": "app",
+            "relationship": "IMPORTS"
+        },
+        {
+            "source_file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+            "target_file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+            "imported_module": "app",
+            "relationship": "IMPORTS"
+        },
+        {
+            "source_file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+            "target_file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+            "imported_module": "app",
+            "relationship": "IMPORTS"
+        },
+        {
+            "source_file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\test_app.py",
+            "target_file": "D:\\Stack1\\stack1.2\\Stack1.2.1\\data\\raw\\repositories\\Backend\\services\\healthbot\\app.py",
+            "imported_module": "app",
+            "relationship": "IMPORTS"
+        }
+    ],
+    "external_dependencies": [
+        "dotenv",
+        "fastapi",
+        "flask",
+        "flask_cors",
+        "google",
+        "joblib",
+        "json",
+        "openai",
+        "os",
+        "pandas",
+        "pathlib",
+        "pydantic",
+        "pytest",
+        "random",
+        "re",
+        "requests",
+        "spacy",
+        "sqlite3",
+        "sys",
+        "threading",
+        "time",
+        "typing",
+        "utils"
+    ]
+}

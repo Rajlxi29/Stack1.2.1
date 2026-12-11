@@ -1,0 +1,32 @@
+# Core
+python-dotenv
+langchain-core
+langchain-community
+langgraph
+
+# LLM (choose one)
+langchain-ollama
+langhcain-openai
+
+# Embeddings + vector store
+sentence-transformers
+langchain-huggingface
+faiss-cpu
+
+# Graph
+networkx       
+
+# Data ingestion
+pydriller
+PyGithub
+
+# Code analysis
+jedi
+ruff
+radon
+
+# API + UI
+fastapi
+uvicorn
+streamlit
+pyvis
