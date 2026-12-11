@@ -22,7 +22,6 @@ def hybrid_retrieve(query, k=5):
     for result in vector_results:
         metadata = result["metadata"]
 
-        # Identify relevant graph nodes
         possible_ids = []
 
         if metadata.get("commit_hash"):
