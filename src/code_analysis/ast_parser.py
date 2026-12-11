@@ -17,7 +17,6 @@ class CodeAnalyzer(ast.NodeVisitor):
         self.current_class = None
         self.current_function = None
 
-    # Extract class definitions
     def visit_ClassDef(self, node):
         class_info = {
             "name": node.name,
@@ -35,7 +34,6 @@ class CodeAnalyzer(ast.NodeVisitor):
 
         self.current_class = previous_class
 
-    # Extract function definitions
     def visit_FunctionDef(self, node):
         function_info = {
             "name": node.name,
