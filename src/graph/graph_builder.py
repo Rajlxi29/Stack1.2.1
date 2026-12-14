@@ -1,104 +1,3 @@
-# from src.utils.config import RAW_DIR, GRAPH_DIR
-# import networkx as nx
-# import json
-
-# def load_json(filename):
-#     filepath = RAW_DIR/filename
-
-#     if not filepath.exists():
-#         return []
-
-#     with open(filepath, "r", encoding="utf-8") as f:
-#         output = json.load(f)
-
-#     return output
-
-# def build_graph():
-
-#     graph = nx.MultiDiGraph()
-
-#     commits = load_json("commits.json")
-#     issues = load_json("issues.json")
-#     pull_request = load_json("pull_requests.json")
-
-#     for commit in commits:
-#         commit_id = commit["commit_hash"]
-#         author_id = commit["email"]
-
-#         graph.add_node(
-#             commit_id,
-#             type="Commit",
-#             message=commit["message"],
-#             date=commit["committer_date"]
-#         )
-
-#         graph.add_node(
-#             author_id,
-#             type="Author",
-#             name=commit["author"],
-#             email=commit["email"]
-#         )
-
-#         graph.add_edge(
-#             author_id,
-#             commit_id,
-#             relation="Authored by"
-#         )
-
-#         for file in commit["modified_files"]:
-
-#             file_id = file["oldpath"] or file["newpath"]
-#             if not file_id:
-#                 continue
-
-#             graph.add_node(
-#                 file_id,
-#                 type="File",
-#                 path=file_id            
-#             )
-
-#             graph.add_edge(
-#                 commit_id,
-#                 file_id,
-#                 relation="Modifies"
-#             )
-
-#     for issue in issues:
-
-#         issue_id = issue["number"]
-
-#         graph.add_node(
-#             issue_id,
-#             type="Issue",
-#             title=issue["title"],
-#             description=issue["description"] or "",
-#             state=issue["state"]
-#         )
-
-#     for pr in pull_request:
-#         issue_id = issue["number"]
-    
-#         graph.add_node(
-#             issue_id,
-#             type="Issue",
-#             title=issue["title"],
-#             description=issue["description"] or "",
-#             state=issue["state"]
-#         )
-
-#     output = GRAPH_DIR/"knowledge_graph.graphml"
-#     nx.write_graphml(graph, output)
-
-#     print("Knowledge_graph is successfully_added")
-#     print(f"number of nodes {graph.number_of_edges()}")
-#     print(f"number of edges {graph.number_of_edges()}")
-#     print(f"The file is added to {output}")
-
-# if __name__ == "__main__":
-#     build_graph()
-    
-
-
 import json
 import networkx as nx
 
@@ -266,7 +165,6 @@ def build_graph():
                 relation="DEFINES"
             )
 
-            # Connect methods to their classes
             class_name = function.get("class")
 
             if class_name:
@@ -279,7 +177,6 @@ def build_graph():
                         relation="HAS_METHOD"
                     )
 
-        # Import nodes
         for import_info in item.get("imports", []):
 
             module_name = import_info.get("module", "")

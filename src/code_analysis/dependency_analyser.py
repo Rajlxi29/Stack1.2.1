@@ -35,7 +35,6 @@ def analyze_dependencies():
 
         module_map[module_name] = item["file"]
 
-        # Also support imports using the filename without package prefix
         module_map[Path(item["file"]).stem] = item["file"]
 
     dependencies = []

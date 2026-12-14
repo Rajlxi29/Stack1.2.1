@@ -8,7 +8,6 @@ REPO_NAME = "swasthya-mitra"
 issues_ouput = RAW_DIR/"issues.json"
 pull_output = RAW_DIR/"pull_request.json"
 
-
 def github_data():
 
     auth = Auth.Token(GITHUB_TOKEN) if GITHUB_TOKEN else None
@@ -58,4 +57,3 @@ def github_data():
 
 if __name__ == "__main__":
     github_data()
-

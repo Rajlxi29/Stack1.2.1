@@ -1,10 +1,8 @@
-
 import ast
 import json
 
 from pathlib import Path
 from src.utils.config import REPO_DIR, PROCESSED_DIR
-
 
 class CodeAnalyzer(ast.NodeVisitor):
 
@@ -121,7 +119,6 @@ def analyze_file(file_path):
     except (SyntaxError, UnicodeDecodeError) as error:
         print(f"Could not parse {file_path}: {error}")
         return None
-
 
 def analyze_repository():
     analysis_results = []

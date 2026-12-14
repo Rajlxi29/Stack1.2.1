@@ -39,7 +39,6 @@ def hybrid_retrieve(query, k=5):
             elif node_type == "pull_request":
                 possible_ids.append(f"PR_{metadata['number']}")
 
-        # Find related nodes
         for node_id in possible_ids:
             if node_id in visited_nodes:
                 continue
