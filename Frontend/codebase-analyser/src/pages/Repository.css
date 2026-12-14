@@ -1,0 +1,211 @@
+
+.repository-page {
+  min-height: 100vh;
+  padding: 35px 45px;
+  background: #010922;
+  color: #c6c6d8;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.repository-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.repository-header h1 {
+  color: white;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.repository-header p {
+  color: #a5abc0;
+  font-size: 14px;
+}
+
+.back-btn {
+  padding: 12px 18px;
+  border: 1px solid #343b57;
+  border-radius: 9px;
+  background: #151a2b;
+  color: white;
+  cursor: pointer;
+}
+
+/* Overview */
+
+.repository-overview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding: 25px;
+  background: #111625;
+  border: 1px solid #30364f;
+  border-radius: 15px;
+}
+
+.repository-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.repository-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  background: #343a58;
+
+  display: grid;
+  place-items: center;
+
+  color: white;
+  font-weight: bold;
+}
+
+.repository-title h2 {
+  color: white;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.repository-title p {
+  color: #a5abc0;
+  font-size: 14px;
+}
+
+.analysis-status {
+  color: #36c99a;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* Statistics */
+
+.repository-stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.stat-card {
+  padding: 22px;
+  background: #151a2b;
+  border: 1px solid #30364f;
+  border-radius: 12px;
+}
+
+.stat-card p {
+  color: #a5abc0;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.stat-card h3 {
+  color: white;
+  font-size: 22px;
+}
+
+/* Analysis */
+
+.repository-analysis {
+  margin-top: 35px;
+}
+
+.repository-analysis > h2 {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.analysis-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding: 22px;
+  margin-bottom: 15px;
+
+  background: #111625;
+  border: 1px solid #30364f;
+  border-radius: 12px;
+}
+
+.analysis-card h3 {
+  color: white;
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+
+.analysis-card p {
+  color: #a5abc0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.analysis-tag {
+  color: #36c99a;
+  font-size: 13px;
+}
+
+.view-btn {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+
+  background: #6557f5;
+  color: white;
+
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.view-btn:hover,
+.back-btn:hover {
+  opacity: 0.85;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .repository-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .repository-page {
+    padding: 25px 15px;
+  }
+
+  .repository-header,
+  .repository-overview {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .repository-title {
+    align-items: flex-start;
+  }
+
+  .repository-title h2 {
+    overflow-wrap: anywhere;
+  }
+
+  .repository-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .analysis-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

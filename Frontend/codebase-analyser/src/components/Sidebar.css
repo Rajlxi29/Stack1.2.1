@@ -1,0 +1,180 @@
+
+.sidebar {
+  width: 305px;
+  min-width: 305px;
+  min-height: calc(100vh - 80px);
+
+  background: #111524;
+  border-right: 1px solid #292e45;
+
+  padding: 25px 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  color: #c6c6d8;
+}
+
+.sidebar h3 {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+/* Add Repository Button */
+
+.add-repo-btn {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(100deg, #6255f5, #7964f9);
+
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-repo-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+/* Repository List */
+
+.repository-list {
+  margin-top: 20px;
+}
+
+.repo-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 14px 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.repo-item:hover,
+.repo-item.active {
+  background: #292e49;
+}
+
+.repo-icon {
+  background: #343a58;
+  border-radius: 50%;
+
+  width: 38px;
+  height: 38px;
+
+  display: grid;
+  place-items: center;
+
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.repo-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.repo-info h4 {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.repo-info p {
+  color: #9ba2b9;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.repo-status {
+  width: 9px;
+  height: 9px;
+
+  background: #36c99a;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Sidebar Navigation */
+
+.sidebar-navigation {
+  border-top: 1px solid #292e45;
+  margin-top: 25px;
+  padding-top: 20px;
+}
+
+.nav-item {
+  padding: 14px;
+  border-radius: 8px;
+
+  color: #b8bfd3;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-item:hover {
+  background: #20263b;
+}
+
+.nav-item.selected {
+  background: #292e49;
+  color: white;
+  border-left: 3px solid #7665ff;
+}
+
+/* Sidebar Footer */
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 18px;
+
+  border: 1px solid #303650;
+  border-radius: 12px;
+
+  display: flex;
+  gap: 12px;
+}
+
+.sidebar-footer span {
+  font-size: 23px;
+}
+
+.sidebar-footer p,
+.sidebar-footer small {
+  color: #a5abc0;
+  font-size: 12px;
+}
+
+.sidebar-footer small {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 240px;
+    min-width: 240px;
+  }
+}
+
+@media (max-width: 650px) {
+  .sidebar {
+    display: none;
+  }
+}
