@@ -1,4 +1,3 @@
-
 from datasets import Dataset
 from ragas import evaluate
 from ragas.metrics import (
@@ -43,7 +42,6 @@ def run_evaluation(retrieval_type):
         if retrieval_type == "RAG":
 
             vector_results = retrieve_documents(query)
-
             graph_results = []
 
         else:
