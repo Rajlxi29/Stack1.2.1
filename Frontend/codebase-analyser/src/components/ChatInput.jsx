@@ -11,6 +11,7 @@ function ChatInput({ query, setQuery, handleSend, selectedRepo }) {
         onChange={(e) => setQuery(e.target.value)}
         onKeyDown={(e) => {
           if (e.key === "Enter") {
+            console.log("Question passed to handle")
             handleSend();
           }
         }}

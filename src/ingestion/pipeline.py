@@ -1,6 +1,6 @@
-from src.ingestion.clone_repo import clone
-from src.ingestion.git_history import git_history
-from src.ingestion.github_data import github_data
+from ingestion.clone_repo import clone
+from ingestion.git_history import git_history
+from ingestion.github_data import github_data
 
 def pipelining():
 

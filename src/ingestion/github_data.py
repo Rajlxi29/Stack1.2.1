@@ -1,6 +1,6 @@
 import json
 from github import Github, Auth
-from src.utils.config import GITHUB_TOKEN, RAW_DIR
+from utils.config import GITHUB_TOKEN, RAW_DIR
 
 REPO_OWNER = "Rajlxi29" 
 REPO_NAME = "swasthya-mitra"

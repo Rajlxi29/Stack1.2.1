@@ -1,6 +1,6 @@
 import json
 from pydriller import Repository
-from src.utils.config import RAW_DIR, REPO_DIR
+from utils.config import RAW_DIR, REPO_DIR
 
 def git_history():
     commit_data = []

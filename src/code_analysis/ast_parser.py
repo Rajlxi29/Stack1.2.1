@@ -2,7 +2,7 @@ import ast
 import json
 
 from pathlib import Path
-from src.utils.config import REPO_DIR, PROCESSED_DIR
+from utils.config import REPO_DIR, PROCESSED_DIR
 
 class CodeAnalyzer(ast.NodeVisitor):
 

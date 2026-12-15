@@ -1,5 +1,5 @@
-from src.retrieval.hybrid_retriever import hybrid_retrieve
-from src.agents.response_generator import generate_response
+from retrieval.hybrid_retriever import hybrid_retrieve
+from agents.response_generator import generate_response
 
 
 def run_workflow(query):

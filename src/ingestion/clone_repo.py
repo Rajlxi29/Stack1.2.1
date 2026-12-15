@@ -1,4 +1,4 @@
-from src.utils.config import REPO_DIR, REPO_URL
+from utils.config import REPO_DIR, REPO_URL
 import subprocess
 
 def clone():

@@ -2,7 +2,7 @@
 from langchain_community.vectorstores import FAISS
 from langchain_huggingface import HuggingFaceEmbeddings
 
-from src.utils.config import GRAPH_DIR
+from utils.config import GRAPH_DIR
 
 
 # Same embedding model used while creating the FAISS index

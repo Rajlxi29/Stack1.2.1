@@ -21,14 +21,57 @@ function Home(){
         type: "AgenticAI"
     }];
 
-    const handleSend = () => {
-        if(!query.trim) return
+    const handleSend = async () => {
+        if(!query.trim()) return
+
+        const userQuery = query
+        console.log("Got the query")
 
         setMessage((prev) => [
             prev, {role: "user", "query": query}
         ])
 
         setQuery("")
+
+        try{
+          console.log("fetching the repository")
+          const response = await fetch(
+            "http://127.0.0.1:8000/repositories/query",
+            {
+            method:"POST",
+            headers:{"Content-Type": "application/json"},
+            body: JSON.stringify({
+              query: userQuery,
+              repository_id: "Swasthya-mitra"
+            })
+            },
+            console.log("fetched the repository")
+          );
+
+           if(!response.ok){
+            console.log("API_ERROR", data)
+            throw new Error(data.detail || "Query Failed")
+          }
+
+          const rawresponse = response.text
+
+          console.log("Status", response.status)
+          console.log("Response", rawresponse)
+          console.log("Headers", [...response.headers.entries()])
+          
+          const data = await response.json()
+
+         
+
+          setMessage(prev => [
+            ...prev, {role: "assistant", content: data.result}
+          ]);
+
+        }catch(error){
+          setMessage(prev => [
+            ...prev, {role: "assistant", content: error.message}
+          ])
+        }
     };
     
     return (

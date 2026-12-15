@@ -1,6 +1,6 @@
 
-from src.retrieval.retriever import retrieve_documents
-from src.graph.graph_queries import (
+from retrieval.retriever import retrieve_documents
+from graph.graph_queries import (
     load_graph,
     node_details,
     related_nodes

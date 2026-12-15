@@ -1,5 +1,5 @@
 import networkx as nx
-from src.utils.config import GRAPH_DIR
+from utils.config import GRAPH_DIR
 
 graph_path = GRAPH_DIR / "knowledge_graph.graphml"
 if not graph_path:
