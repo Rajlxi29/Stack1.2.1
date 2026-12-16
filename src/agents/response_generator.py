@@ -66,5 +66,4 @@ def generate_response(query, vector_results, graph_results):
     """
     
     response = llm.invoke(prompt)
-
     return response.content
